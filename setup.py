@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 
 setup(
-    name="optativa_pycicd",
+    name="kcrs_PICD",
     version="1.0.0",
     author="Kevin Rojas",
     author_email="kevinfisic@gmail.com",
